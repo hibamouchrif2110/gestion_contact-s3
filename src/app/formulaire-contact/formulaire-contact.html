@@ -1,0 +1,44 @@
+<div class="formulaire">
+  <h3>Ajouter un contact</h3>
+  
+  <form (ngSubmit)="onSubmit()">
+    <div>
+      <label>Nom :</label>
+      <input 
+        type="text" 
+        [(ngModel)]="nom" 
+        name="nom" 
+        required>
+    </div>
+    
+    <div>
+      <label>Email :</label>
+      <input 
+        type="email" 
+        [(ngModel)]="email" 
+        name="email" 
+        required>
+    </div>
+    
+    <div>
+      <label>Score (0-20) :</label>
+      <input 
+        type="number" 
+        [(ngModel)]="score" 
+        name="score" 
+        min="0" 
+        max="20">
+    </div>
+    
+    <div>
+      <label>Rôle :</label>
+      <select [(ngModel)]="role" name="role">
+        <option value="admin">Admin</option>
+        <option value="user">Utilisateur</option>
+        <option value="guest">Visiteur</option>
+      </select>
+    </div>
+    
+    <button type="submit">Ajouter</button>
+  </form>
+</div>
